@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Мой Каталог</string>
+    <string name="btn_open_catalog">Открыть каталог</string>
+    <string name="btn_add">Добавить</string>
+    <string name="hint_title">Введите название</string>
+    <string name="hint_genre">Введите жанр</string>
+    <string name="hint_rating">Рейтинг от 1 до 10</string>
+</resources>
